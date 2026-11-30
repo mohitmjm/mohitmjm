@@ -4,11 +4,13 @@
 
 **CSE (AI & ML) · Class of 2027 · Building intelligent software from idea to deployment**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0D9488?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohitmjm/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mohitmohatkar.in-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mohitmohatkar.in)
 [![Repositories](https://img.shields.io/badge/Repositories-View%20Work-1D4ED8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohitmjm?tab=repositories)
 [![Availability](https://img.shields.io/badge/Open%20to-Internships%20%26%20Graduate%20Roles-334155?style=for-the-badge)](https://github.com/mohitmjm)
 
 </div>
+
+**Website:** [mohitmohatkar.in](https://mohitmohatkar.in)
 
 ## 01 / About me
 
@@ -91,6 +93,6 @@ I'm a Computer Science and Engineering student specializing in AI and Machine Le
 
 **Build with purpose. Learn by shipping.**
 
-[Explore my work →](https://github.com/mohitmjm?tab=repositories)
+[Visit my website →](https://mohitmohatkar.in) · [Explore my repositories →](https://github.com/mohitmjm?tab=repositories)
 
 </div>
